@@ -1,0 +1,9 @@
+langchain
+langchain-ollama
+python-dotenv
+pydantic
+langsmith
+langgraph
+opencv-python
+ultralytics
+pillow
